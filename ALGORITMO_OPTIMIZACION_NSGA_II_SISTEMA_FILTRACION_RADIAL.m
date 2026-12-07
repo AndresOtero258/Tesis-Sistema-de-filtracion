@@ -1,5 +1,6 @@
 %% TRABAJO DE GRADO: Sistema de filtración radial
 %% Ingeniería Mecánica
+%% Sebastian Lopez Puni, Andres Felipe Otero Gaitan
 
 % Se limpia el espacio de trabajo
 
